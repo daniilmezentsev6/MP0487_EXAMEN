@@ -11,7 +11,7 @@ void main() {
       price: AppConstants.defaultProduct1Price,
       stock: AppConstants.defaultProduct1Stock,
       category: AppConstants.defaultProduct1Category,
-      dateAdded: DateTime(2024, 1, 15),
+      dateAdded: DateTime(2024, 1, 15), 
     ),
     Product(
       id: AppConstants.defaultProduct2Id,
