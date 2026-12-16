@@ -1,6 +1,7 @@
 import 'dart:io'; // Required to capture user keyboard input via stdin
 import 'package:retail_manager/src/internal.dart';
 import 'package:retail_manager/src/constants.dart';
+// test test7льльльжзл
 
 void main() {
   // Initialize retail data collections
