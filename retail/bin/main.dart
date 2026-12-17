@@ -288,7 +288,7 @@ Map<String, int> createNewOrder(
       'nextTransactionId': nextTransactionId,
     };
   }
-
+//sdsaw
   double totalPrice = selectedProduct.price * orderQuantity;
 
   // Create order

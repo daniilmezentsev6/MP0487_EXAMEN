@@ -198,7 +198,7 @@ double calculateCustomerTotalSpending(List<Order> orders, int customerId) {
 /// Calculates total revenue from all orders
 ///
 /// [orders] The list of all orders
-/// Returns total revenue
+/// Returns total rev enue
 double calculateTotalRevenue(List<Order> orders) {
   double total = 0.0;
   for (var order in orders) {
