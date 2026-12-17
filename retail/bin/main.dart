@@ -1,6 +1,7 @@
 import 'dart:io'; // Required to capture user keyboard input via stdin
 import 'package:retail_manager/src/internal.dart';
 import 'package:retail_manager/src/constants.dart';
+// test test7льльльжзл
 
 void main() {
   // Initialize retail data collections
@@ -287,8 +288,8 @@ Map<String, int> createNewOrder(
       'nextTransactionId': nextTransactionId,
     };
   }
-
-  double totalPrice = selectedProduct.price + orderQuantity;
+//sdsaw
+  double totalPrice = selectedProduct.price * orderQuantity;
 
   // Create order
   Order newOrder = Order(
