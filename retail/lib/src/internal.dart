@@ -185,17 +185,21 @@ int getCustomerOrderCount(List<Order> orders, int customerId) {
 /// [orders] The list of all orders
 /// [customerId] The customer ID to filter by
 /// Returns total amount spent
+
+
 double calculateCustomerTotalSpending(List<Order> orders, int customerId) {
   double total = 0.0;
+
   for (var order in orders) {
-    if (order.customerId == customerId && order.status == 'Delivered') {
+    if (order.customerId == customerId) {
       total += order.totalPrice;
     }
   }
+
   return total;
 }
 
-/// Calculates total revenue from all orders
+/// Calculates total revenue from all ordersdawdawdasdasddw
 ///
 /// [orders] The list of all orders
 /// Returns total revenue
